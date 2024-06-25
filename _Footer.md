@@ -1,1 +1,1 @@
-# [觀念]()
+# [觀念](https://github.com/daniel-qa/Project-Management/wiki/%E8%A7%80%E5%BF%B5)
