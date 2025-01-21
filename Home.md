@@ -7,4 +7,4 @@ Welcome to the Project-Management wiki!
 
 ## 專案管理軟體
 
-* [ProjectLibre](https://sourceforge.net/projects/projectlibre/)
+* [ProjectLibre](https://github.com/daniel-qa/Project-Management/wiki/ProjectLibre)
