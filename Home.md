@@ -10,3 +10,4 @@ Welcome to the Project-Management wiki!
 
 ## AIDD (AI Driven Development)
 
+* [FRD 和 PRD 文件](https://github.com/daniel-qa/Project-Management/tree/main/AIDD)
