@@ -3,6 +3,7 @@ Welcome to the Project-Management wiki!
 
 ## [WBS](https://github.com/daniel-qa/Project-Management/wiki/WBS)
 
+## [System Artitecture](https://github.com/daniel-qa/Project-Management/wiki/System-Artitecture)
 
 ## 專案管理軟體
 
